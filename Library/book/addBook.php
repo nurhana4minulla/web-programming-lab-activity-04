@@ -70,7 +70,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     </style>
 </head>
 <body>
-    <h1>Add Product</h1>
+    <h1>Add Book</h1>
     <form action="" method="post">
         <label for="">Field with <span>*</span> is required</label><br>
 
@@ -101,3 +101,4 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     </form>
 </body>
 </html>
+
