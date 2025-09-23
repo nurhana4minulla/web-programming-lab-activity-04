@@ -19,7 +19,7 @@ if($_SERVER["REQUEST_METHOD"] == "GET"){
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>View</title>
+    <title>View Book</title>
 
     <style>
         table, tr, td{
@@ -45,7 +45,7 @@ if($_SERVER["REQUEST_METHOD"] == "GET"){
     </style>
 </head>
 <body>
-    <h1>List of Products</h1>
+    <h1>List of Books</h1>
 
      <form action="" method="GET">
         <label for="">Search:</label>
@@ -92,4 +92,5 @@ if($_SERVER["REQUEST_METHOD"] == "GET"){
     </table>
     
 </body>
+
 </html>
